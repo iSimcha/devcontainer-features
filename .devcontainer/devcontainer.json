@@ -13,7 +13,7 @@
         "ghcr.io/devcontainers/features/node:2.1.2": {},
         "ghcr.io/isimcha/devcontainer-features/dev-tools:1": {},
         // `devcontainer features test` needs a Docker daemon.
-        "ghcr.io/devcontainers/features/docker-in-docker:4.1.3": {}
+        "ghcr.io/devcontainers/features/docker-in-docker:4.1.4": {}
     },
     "waitFor": "onCreateCommand",
     "customizations": {
