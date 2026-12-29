@@ -1,27 +1,19 @@
 [
     {
-        "repo": "BurntSushi/ripgrep",
-        "description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
-        "version": "14.1.1",
-        "filename": "ripgrep-14.1.1-x86_64-unknown-linux-musl.tar.gz",
-        "sha256": "4cf9f2741e6c465ffdb7c26f38056a59e2a2544b51f7cc128ef28337eeae4d8e",
-        "glob": "rg"
-    },
-    {
-        "repo": "astral-sh/uv",
-        "description": "An extremely fast Python package and project manager, written in Rust",
-        "version": "0.12.17",
-        "filename": "uv-x86_64-unknown-linux-musl.tar.gz",
-        "sha256": "6401c4665d8fa2a9893e087c91f585430738e3170f5398a1141483efb4a93310",
-        "glob": "uv*"
-    },
-    {
         "repo": "biomejs/biome",
         "description": "A toolchain for web projects: formatter and linter for JavaScript, TypeScript, JSX, CSS and GraphQL",
         "version": "@biomejs/biome@2.5.14",
         "filename": "biome-linux-x64-musl",
         "sha256": "d15a39b256ca1294fe8f8817f9162f7c26229ca0cb8bd19d0369540c1a01d781",
         "bin": "biome"
+    },
+    {
+        "repo": "oven-sh/bun",
+        "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager - all in one",
+        "version": "bun-v1.5.0",
+        "filename": "bun-linux-x64.zip",
+        "sha256": "a88270d43012c3dd0bf41f1977af753851c383b179c889ae1dba822c43533b8e",
+        "glob": "bun"
     },
     {
         "repo": "caddyserver/caddy",
@@ -32,14 +24,6 @@
         "glob": "caddy"
     },
     {
-        "repo": "casey/just",
-        "description": "just is a handy way to save and run project-specific commands",
-        "version": "1.38.0",
-        "filename": "just-1.38.0-x86_64-unknown-linux-musl.tar.gz",
-        "sha256": "c803e67fd7b0af01667bd537197bc3df319938eacf9e8d51a441c71d03035bb5",
-        "glob": "just"
-    },
-    {
         "repo": "d2lang/d2",
         "description": "A modern diagram scripting language that turns text to diagrams",
         "version": "v0.9.0",
@@ -48,44 +32,12 @@
         "glob": "d2"
     },
     {
-        "repo": "ducaale/xh",
-        "description": "Friendly and fast tool for sending HTTP requests",
-        "version": "v0.23.1",
-        "filename": "xh-v0.23.1-x86_64-unknown-linux-musl.tar.gz",
-        "sha256": "a29ed6afcabf2c575c24499397fa3a840047dffc4a68e4a1a886f22584712946",
-        "glob": "xh"
-    },
-    {
-        "repo": "hairyhenderson/gomplate",
-        "description": "A flexible commandline tool for template rendering. Supports lots of local and remote datasources",
-        "version": "v4.3.0",
-        "filename": "gomplate_linux-amd64",
-        "sha256": "8adb82e5be7dfde49857ebd7c948fd8f9b10cdcdb13f71b74685dff6e6756890",
-        "bin": "gomplate"
-    },
-    {
-        "repo": "mikefarah/yq",
-        "description": "yq is a portable command-line YAML, JSON, XML, CSV, TOML and properties processor",
-        "version": "v4.45.1",
-        "filename": "yq_linux_amd64",
-        "sha256": "654d2943ca1d3be2024089eb4f270f4070f491a0610481d128509b2834870049",
-        "bin": "yq"
-    },
-    {
-        "repo": "mongodb/kingfisher",
-        "description": "Secret scanner that finds and validates credentials in files and git history",
-        "version": "v2.11.1",
-        "filename": "kingfisher-linux-x64.tgz",
-        "sha256": "84e4a4c45814f05e80aa8eee768e5170d758736fa116ffaf03565da4d5a77447",
-        "glob": "kingfisher"
-    },
-    {
-        "repo": "oven-sh/bun",
-        "description": "Incredibly fast JavaScript runtime, bundler, test runner, and package manager \u2013 all in one",
-        "version": "bun-v1.4.4",
-        "filename": "bun-linux-x64.zip",
-        "sha256": "bf8ccbfb2b0b80159e0f9a6d15c55317add8077534dbc6130a3edb52fccb395c",
-        "glob": "bun"
+        "repo": "sharkdp/fd",
+        "description": "A simple, fast and user-friendly alternative to 'find'",
+        "version": "v10.2.0",
+        "filename": "fd-v10.2.0-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "d9bfa25ec28624545c222992e1b00673b7c9ca5eb15393c40369f10b28f9c932",
+        "glob": "fd"
     },
     {
         "repo": "pandoras-box/forgejo-cli",
@@ -97,13 +49,28 @@
         "bin": "fj"
     },
     {
-        "repo": "pandoras-box/youtrack-cli",
-        "description": "YouTrack CLI for issues, articles, boards, knowledge base and time tracking",
-        "version": "v0.16.0",
-        "url": "https://dev.a8n.run/api/packages/pandoras-box/generic/youtrack-cli/v0.16.0/yt-linux-x86_64",
-        "filename": "yt-linux-x86_64",
-        "sha256": "671b634e0e01495f68a5a7b378872acaa5f9c58ed73c77f2dd930abfc70dfdd3",
-        "bin": "yt"
+        "repo": "hairyhenderson/gomplate",
+        "description": "A flexible commandline tool for template rendering. Supports lots of local and remote datasources",
+        "version": "v4.3.0",
+        "filename": "gomplate_linux-amd64",
+        "sha256": "8adb82e5be7dfde49857ebd7c948fd8f9b10cdcdb13f71b74685dff6e6756890",
+        "bin": "gomplate"
+    },
+    {
+        "repo": "casey/just",
+        "description": "just is a handy way to save and run project-specific commands",
+        "version": "1.38.0",
+        "filename": "just-1.38.0-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "c803e67fd7b0af01667bd537197bc3df319938eacf9e8d51a441c71d03035bb5",
+        "glob": "just"
+    },
+    {
+        "repo": "mongodb/kingfisher",
+        "description": "Secret scanner that finds and validates credentials in files and git history",
+        "version": "v2.11.1",
+        "filename": "kingfisher-linux-x64.tgz",
+        "sha256": "84e4a4c45814f05e80aa8eee768e5170d758736fa116ffaf03565da4d5a77447",
+        "glob": "kingfisher"
     },
     {
         "repo": "praetorian-inc/noseyparker",
@@ -114,20 +81,20 @@
         "glob": "noseyparker"
     },
     {
-        "repo": "praetorian-inc/titus",
-        "description": "Fast secrets scanner that finds credentials in code, files, and git history",
-        "version": "v1.2.11",
-        "filename": "titus-linux-amd64",
-        "sha256": "c3c5bc8dccdc59cc1583384b28bf9d85c9fb93f7f758e665440e7d296dac351b",
-        "bin": "titus"
+        "repo": "str4d/rage",
+        "description": "A simple, secure and modern file encryption tool (and Rust library) with small explicit keys, no config options, and UNIX-style composability",
+        "version": "v0.11.1",
+        "filename": "rage-v0.11.1-x86_64-linux.tar.gz",
+        "sha256": "b737607e430c0c92c3a566b82c7d7a3a051a10f5c0d8e5a82848c4572e31a8e9",
+        "glob": "rage"
     },
     {
-        "repo": "sharkdp/fd",
-        "description": "A simple, fast and user-friendly alternative to 'find'",
-        "version": "v10.2.0",
-        "filename": "fd-v10.2.0-x86_64-unknown-linux-musl.tar.gz",
-        "sha256": "d9bfa25ec28624545c222992e1b00673b7c9ca5eb15393c40369f10b28f9c932",
-        "glob": "fd"
+        "repo": "BurntSushi/ripgrep",
+        "description": "ripgrep recursively searches directories for a regex pattern while respecting your gitignore",
+        "version": "14.1.1",
+        "filename": "ripgrep-14.1.1-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "4cf9f2741e6c465ffdb7c26f38056a59e2a2544b51f7cc128ef28337eeae4d8e",
+        "glob": "rg"
     },
     {
         "repo": "starship/starship",
@@ -138,12 +105,12 @@
         "glob": "starship"
     },
     {
-        "repo": "str4d/rage",
-        "description": "A simple, secure and modern file encryption tool (and Rust library) with small explicit keys, no config options, and UNIX-style composability",
-        "version": "v0.11.1",
-        "filename": "rage-v0.11.1-x86_64-linux.tar.gz",
-        "sha256": "b737607e430c0c92c3a566b82c7d7a3a051a10f5c0d8e5a82848c4572e31a8e9",
-        "glob": "rage"
+        "repo": "praetorian-inc/titus",
+        "description": "Fast secrets scanner that finds credentials in code, files, and git history",
+        "version": "v1.2.11",
+        "filename": "titus-linux-amd64",
+        "sha256": "c3c5bc8dccdc59cc1583384b28bf9d85c9fb93f7f758e665440e7d296dac351b",
+        "bin": "titus"
     },
     {
         "repo": "trufflesecurity/trufflehog",
@@ -152,5 +119,38 @@
         "filename": "trufflehog_3.99.2_linux_amd64.tar.gz",
         "sha256": "3c7b0d1dc4278294269bfdd7594bca8bb28c78da0a4a06ad202ded37b48deca4",
         "glob": "trufflehog"
+    },
+    {
+        "repo": "astral-sh/uv",
+        "description": "An extremely fast Python package and project manager, written in Rust",
+        "version": "0.12.17",
+        "filename": "uv-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "6401c4665d8fa2a9893e087c91f585430738e3170f5398a1141483efb4a93310",
+        "glob": "uv*"
+    },
+    {
+        "repo": "ducaale/xh",
+        "description": "Friendly and fast tool for sending HTTP requests",
+        "version": "v0.23.1",
+        "filename": "xh-v0.23.1-x86_64-unknown-linux-musl.tar.gz",
+        "sha256": "a29ed6afcabf2c575c24499397fa3a840047dffc4a68e4a1a886f22584712946",
+        "glob": "xh"
+    },
+    {
+        "repo": "mikefarah/yq",
+        "description": "yq is a portable command-line YAML, JSON, XML, CSV, TOML and properties processor",
+        "version": "v4.45.1",
+        "filename": "yq_linux_amd64",
+        "sha256": "654d2943ca1d3be2024089eb4f270f4070f491a0610481d128509b2834870049",
+        "bin": "yq"
+    },
+    {
+        "repo": "pandoras-box/youtrack-cli",
+        "description": "YouTrack CLI for issues, articles, boards, knowledge base and time tracking",
+        "version": "v0.16.0",
+        "url": "https://dev.a8n.run/api/packages/pandoras-box/generic/youtrack-cli/v0.16.0/yt-linux-x86_64",
+        "filename": "yt-linux-x86_64",
+        "sha256": "671b634e0e01495f68a5a7b378872acaa5f9c58ed73c77f2dd930abfc70dfdd3",
+        "bin": "yt"
     }
 ]

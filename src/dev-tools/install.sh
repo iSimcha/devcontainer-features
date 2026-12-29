@@ -25,7 +25,7 @@ fi
 
 if [[ "${INSTALL_CSPELL}" = "true" ]]; then
 	echo "(*) Installing cspell..."
-	npm install --global cspell@latest
+	npm install --global cspell@8.19.4
 fi
 
 if [[ "${INSTALL_CLAUDE_CODE}" = "true" ]]; then

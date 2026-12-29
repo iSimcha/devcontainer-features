@@ -1,7 +1,7 @@
 {
 	"name": "iSimcha Dev Tools",
 	"id": "dev-tools",
-	"version": "1.0.0",
+	"version": "1.0.1",
 	"description": "Installs the shared npm-based developer CLIs: cspell and the Claude Code CLI.",
 	"documentationURL": "https://github.com/iSimcha/devcontainer-features/tree/main/src/dev-tools",
 	"options": {
